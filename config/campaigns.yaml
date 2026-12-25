@@ -32,7 +32,6 @@ results:
   every: 15m # how often Analytics, Messages, CRM and Audience are read
   settle: 14d # an ended campaign's results are read for two more weeks, then kept as they were
 
-
 # The products results come from. Each token names the variable that holds it; the token needs the viewer role.
 # analytics: { url: http://analytics:8080, token: CAMPAIGNS_ANALYTICS_TOKEN, site: www }
 # messages: { url: http://messages:8080, token: CAMPAIGNS_MESSAGES_TOKEN }
